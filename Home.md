@@ -1,0 +1,1 @@
+Cloning this whole repo (including Wiki) because it seems to be abandoned - copied from https://github.com/kabukky/journey/wiki/
